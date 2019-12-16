@@ -1,7 +1,5 @@
 
-To load the glosstag into [[http://github.com/own-pt/sensetion.el][sensetion]] you'll need [[http://www.sbcl.org/][SBCL]] and [[https://www.quicklisp.org/][quicklisp]] installed.
-
-The code for convert original XML data to JSON is at the glosstag.initial package in the glosstag librarty.
+To load the glosstag into [[http://github.com/own-pt/sensetion.el][sensetion]] you'll need [[http://www.sbcl.org/][SBCL]] and [[https://www.quicklisp.org/][quicklisp]] installed. The code for convert original XML data to JSON is at the glosstag.initial package in the glosstag library.
 
 Example:
 
