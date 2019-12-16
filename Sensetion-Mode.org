@@ -1,10 +1,7 @@
-** Glosstag Corpus
 
-This section is only relevant if you want to generate data from the
-glosstag corpus. You'll need [[http://www.sbcl.org/][SBCL]] and [[https://www.quicklisp.org/][quicklisp]] installed.
+To load the glosstag into [[http://github.com/own-pt/sensetion.el][sensetion]] you'll need [[http://www.sbcl.org/][SBCL]] and [[https://www.quicklisp.org/][quicklisp]] installed.
 
-The script at =utils/convert-glosstag.lisp= performs the conversion
-from the plist format we previously used.
+The code for convert original XML data to JSON is at the glosstag.initial package in the glosstag librarty.
 
 Example:
 
